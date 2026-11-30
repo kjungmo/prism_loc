@@ -1051,7 +1051,7 @@ rc=0
 
 === Final head: --scenario gnss_stand_go_b (first run of the final build) ===
 error    libmamba Could not set lock (Resource temporarily unavailable)
-warning  libmamba Cannot lock '/home/cona/.cache/mamba/proc'
+warning  libmamba Cannot lock '$HOME/.cache/mamba/proc'
     Waiting for other mamba process to finish
 [gnss_stand_go_b]
   PASS: antenna (-0.3, 0.2, 1.0), standing 600 s with the gyro bias, then a start and a stop: before the start: height error 0.027 m (need <= 0.25), tilt 0.0022 rad (need <= 0.03)
